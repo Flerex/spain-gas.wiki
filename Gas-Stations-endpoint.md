@@ -21,7 +21,7 @@ The returned object once `get()` is called is an instance of `GasStation`. The a
 
 - `id`: The internal ID used to identify this gas station.
 - `label`: The name of the gas station.
-- `price`: Price of the fuel. Only shown when filtering by fuel.
+- `price`: Price of the fuel. Only provided when filtering by fuel.
 - `priceLastUpdatedAt`: Last update of fuel prices.
 - `owner`: Owner of the gas station.
 - `address`: Address of the gas station. This object is an instance of `Address` and provides its own properties like `line`, `town`, `postalCode` and `province`.
