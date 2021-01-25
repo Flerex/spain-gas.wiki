@@ -24,7 +24,7 @@ The returned object once `get()` is called is an instance of `GasStation`. The a
 - `price`: Price of the fuel. Only shown when filtering by fuel.
 - `priceLastUpdatedAt`: Last update of fuel prices.
 - `owner`: Owner of the gas station.
-- `address`: Address of the gas station.
+- `address`: Address of the gas station. This object is an instance of `Address` and provides its own properties like `line`, `town`, `postalCode` and `province`.
 - `salesType`: Sales type of the gas station. Instance of `SalesType`.
 - `location`: Location of the gas station. See [Location utilities](https://github.com/Flerex/spain-gas/wiki/Location-utilities) to know more about the `Location` object.
 - `bioethanolPercentage`: The bioethanol percentage.
